@@ -2,6 +2,8 @@
 
 A local travel-planning expert chatbot with a simple web chat UI, powered by FastAPI and Azure AI Foundry via the OpenAI-compatible API.
 
+Note: Requires your own Azure AI Foundry endpoint and key.
+
 ## Setup
 
 1. Create a virtual environment:
